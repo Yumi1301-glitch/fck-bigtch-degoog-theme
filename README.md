@@ -3,7 +3,7 @@
 Kanagawa theme for the Degoog meta search engine with custom branding:
 
 - Logo shows **FCK BIG TCH** instead of "degoog" (color gradient wordmark)
-- All green accents replaced with **lilac**
+- All green accents replaced with **lila**
 - **Unclicked links green, clicked links red**
 - Variants: Wave, Dragon, Lotus
 
