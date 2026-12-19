@@ -1127,3 +1127,24 @@ a:visited {
   color: var(--text-link) !important;
   text-decoration: underline;
 }
+
+/* =============================================================
+ *  RETRY BUTTONS - paint any retry button lilac
+ *  ============================================================= */
+button[class*="retry"],
+a[class*="retry"],
+button[class*="Retry"],
+a[class*="Retry"] {
+  background: #957fb8 !important;
+  border: 1px solid #957fb8 !important;
+  color: #1f1f28 !important;
+  border-radius: 8px !important;
+}
+
+button[class*="retry"]:hover,
+a[class*="retry"]:hover,
+button[class*="Retry"]:hover,
+a[class*="Retry"]:hover {
+  background: #a59bbf !important;
+  border-color: #a59bbf !important;
+}
