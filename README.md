@@ -12,5 +12,5 @@ Based on the [Kanagawa theme by Georgvwt](https://codeberg.org/Georgevhx/georgvw
 ## Install
 
 1. In Degoog: **Settings -> Extensions -> Install from URL**
-2. Enter: `https://github.com/Yumi1301-glitch/fck-bigtech-degoog-theme.git`
+2. Enter: `[https://github.com/Yumi1301-glitch/fck-bigtech-degoog-theme.git](https://github.com/Yumi1301-glitch/fck-bigtch-degoog-theme.git)`
 3. Select **Kanagawa**, then activate it under **Settings -> Themes**
