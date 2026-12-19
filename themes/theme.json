@@ -1,0 +1,19 @@
+{
+  "name": "Kanagawa",
+  "author": "Georgvwt",
+  "description": "Kanagawa - dark color scheme inspired by the famous painting by Katsushika Hokusai. Variants: Wave, Dragon, Lotus. FCK BIG TCH branding, lilac accents, green/red link colors.",
+  "version": "1.0.1",
+  "css": "style.css",
+  "settingsSchema": [
+    {
+      "key": "variant",
+      "label": "Variant",
+      "type": "select",
+      "options": ["wave", "dragon", "lotus"],
+      "description": "Choose your Kanagawa variant."
+    }
+  ],
+  "dataAttrsFromSettings": {
+    "variant": "kanagawa-variant"
+  }
+}
