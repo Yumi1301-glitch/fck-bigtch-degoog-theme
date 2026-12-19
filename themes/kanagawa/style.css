@@ -1128,32 +1128,31 @@ a:visited {
   text-decoration: underline;
 }
 
+
 /* =============================================================
- *  RETRY BUTTONS - paint any retry button lilac
+ *  SEARCH SUGGESTIONS / RELATED SEARCHES - lilac
+ *  (overrides the green link rule for suggestion elements only)
  *  ============================================================= */
-button[class*="retry"],
-a[class*="retry"],
-button[class*="Retry"],
-a[class*="Retry"] {
-  background: #957fb8 !important;
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-  color: #1f1f28 !important;
-  border-radius: 8px !important;
+[class*="related"] a,
+[class*="related"] li,
+[class*="related"] span,
+[class*="suggestion"] a,
+[class*="suggestion"] li,
+[class*="suggestion"] span,
+.ac-item,
+.ac-item a,
+.ac-item span,
+.related-searches a,
+.related-searches li,
+.related-searches span {
+  color: #957fb8 !important;
 }
 
-button[class*="retry"]:hover,
-a[class*="retry"]:hover,
-button[class*="Retry"]:hover,
-a[class*="Retry"]:hover {
-  background: #a59bbf !important;
-}
-
-button[class*="retry"]:focus,
-a[class*="retry"]:focus,
-button[class*="Retry"]:focus,
-a[class*="Retry"]:focus {
-  outline: none !important;
-  box-shadow: none !important;
+[class*="related"] a:hover,
+[class*="suggestion"] a:hover,
+.ac-item a:hover,
+.ac-item:hover,
+.related-searches a:hover {
+  color: #a59bbf !important;
+  text-decoration: underline;
 }
