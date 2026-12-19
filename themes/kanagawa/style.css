@@ -1136,7 +1136,9 @@ a[class*="retry"],
 button[class*="Retry"],
 a[class*="Retry"] {
   background: #957fb8 !important;
-  border: 1px solid #957fb8 !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
   color: #1f1f28 !important;
   border-radius: 8px !important;
 }
@@ -1146,5 +1148,12 @@ a[class*="retry"]:hover,
 button[class*="Retry"]:hover,
 a[class*="Retry"]:hover {
   background: #a59bbf !important;
-  border-color: #a59bbf !important;
+}
+
+button[class*="retry"]:focus,
+a[class*="retry"]:focus,
+button[class*="Retry"]:focus,
+a[class*="Retry"]:focus {
+  outline: none !important;
+  box-shadow: none !important;
 }
